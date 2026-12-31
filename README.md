@@ -101,7 +101,7 @@ To submit to the [Semantic Kernel plugin directory](https://learn.microsoft.com/
      "name_for_human": "WordOrb Vocabulary",
      "name_for_model": "wordorb",
      "description_for_human": "Look up words, get lessons, take quizzes, and explore vocabulary connections.",
-     "description_for_model": "Access the WordOrb dictionary (162K words), structured lessons (226K blocks), quiz questions (21K), and knowledge graph (30K connections) for vocabulary education.",
+     "description_for_model": "Access the WordOrb dictionary (162K words), structured lessons, quiz questions (45,916), and knowledge graph (30,526 connections) for vocabulary education.",
      "api": {
        "type": "openapi",
        "url": "https://wordorb.ai/.well-known/openapi.json"
